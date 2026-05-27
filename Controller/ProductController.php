@@ -6,7 +6,7 @@ $product = new ProductController();
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
-    // Create a new product
+    // Create a new product hola
     if (isset($_POST['createNewProduct'])) {
         $product->createProduct();
     }
